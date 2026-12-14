@@ -3,7 +3,8 @@
 title: Gena Ramos
 description: Cabeleireira profissional com mais de 30 anos de experiência em cinema, teatro e televisão.
 # Shown after the name in the home page <title>: "Gena Ramos | <tagline>".
-tagline: Cabeleireira para cinema, televisão, teatro e casamentos
+# Keep the whole title under about 55 characters (Google cuts it at ~580 px).
+tagline: Cabeleireira para cinema, TV e teatro
 lang: pt-PT
 locale: pt_PT
 

@@ -255,6 +255,7 @@ collections:
           - { label: 'Telemóvel (para ligar)', name: 'phone_link', widget: 'string', hint: 'Sem espaços. Ex.: +351966008332' }
           - { label: 'Email', name: 'email', widget: 'string' }
           - { label: 'Localidade', name: 'location', widget: 'string', required: false }
+          - { label: 'Instagram', name: 'instagram', widget: 'string', required: false, hint: 'Endereço completo do perfil, ex.: https://www.instagram.com/ramosgenas/' }
           - { label: 'Currículo (PDF)', name: 'cv', widget: 'file', required: false }
           - label: 'Redes e ligações'
             name: 'links'

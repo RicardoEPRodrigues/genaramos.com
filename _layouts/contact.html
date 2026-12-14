@@ -3,6 +3,7 @@ layout: default
 ---
 {%- comment -%} The Contactos page. Phone, email and location come from _data/settings.yml. {%- endcomment -%}
 {%- assign s = site.data.settings -%}
+{%- assign ig_handle = s.instagram | split: '/' | last -%}
 <section class="contact-hero">
     <div class="contact-hero__text">
         {% include page-head.html %}
@@ -10,6 +11,7 @@ layout: default
         <ul class="contact-rows">
             <li><span class="contact-rows__icon">{% include icon.html name="phone" %}</span><span><span class="stats__label">Telemóvel</span><a href="tel:{{ s.phone_link }}">{{ s.phone }}</a></span></li>
             <li><span class="contact-rows__icon">{% include icon.html name="mail" %}</span><span><span class="stats__label">Email</span><a href="mailto:{{ s.email }}">{{ s.email }}</a></span></li>
+            {% if s.instagram %}<li><span class="contact-rows__icon">{% include icon.html name="instagram" %}</span><span><span class="stats__label">Instagram</span><a href="{{ s.instagram }}" target="_blank" rel="noopener">@{{ ig_handle }}</a></span></li>{% endif %}
             {% if s.location %}<li><span class="contact-rows__icon">{% include icon.html name="map-pin" %}</span><span><span class="stats__label">Onde</span><span>{{ s.location }}</span></span></li>{% endif %}
         </ul>
         <div class="actions">

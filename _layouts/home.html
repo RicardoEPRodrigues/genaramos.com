@@ -7,12 +7,12 @@ layout: default
 {%- endcomment -%}
 <section class="hero">
     <div class="hero__text">
-        {% if page.kicker %}<p class="kicker">{{ page.kicker }}</p>{% endif %}
-        <h1 class="hero__title">{{ page.headline }}{% if page.headline_accent %} <em>{{ page.headline_accent }}</em>{% endif %}</h1>
+        {%- comment -%} The name opens the h1 (shown as the gold kicker line) so the heading says who this is. {%- endcomment %}
+        <h1 class="hero__title"><span class="kicker hero__kicker">{{ site.data.settings.name }}{% if page.kicker %} · {{ page.kicker }}{% endif %}</span>{{ page.headline }}{% if page.headline_accent %} <em>{{ page.headline_accent }}</em>{% endif %}</h1>
         {% if page.intro %}<p class="hero__lead">{{ page.intro }}</p>{% endif %}
         <div class="actions">
             <a class="btn btn--primary" href="{{ '/portfolio/' | relative_url }}">Ver portfólio{% include icon.html name="arrow-right" %}</a>
-            <a class="btn btn--ghost" href="{{ '/servicos/' | relative_url }}">Serviços</a>
+            <a class="btn btn--ghost" href="{{ '/servicos/' | relative_url }}">Ver serviços</a>
         </div>
     </div>
     {% if page.hero_image %}
@@ -82,12 +82,13 @@ layout: default
         <h2 class="section__title section__title--narrow">{{ page.services_title }}</h2>
         <div class="cards">
             {% for s in site.data.services.services %}
-                <a class="card" href="{{ '/servicos/' | relative_url }}#{{ s.title | slugify }}">
+                {%- comment -%} Only the title is the link (short anchor text); it stretches over the whole card. {%- endcomment %}
+                <div class="card">
                     {% if s.image %}<img src="{{ s.image | relative_url }}" alt="{{ s.image_alt }}" loading="lazy">{% endif %}
                     <span class="card__num">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
-                    <span class="card__title">{{ s.title }}</span>
-                    <span class="card__text">{{ s.summary }}</span>
-                </a>
+                    <h3 class="card__title"><a class="card__link" href="{{ '/servicos/' | relative_url }}#{{ s.title | slugify }}">{{ s.title }}</a></h3>
+                    <p class="card__text">{{ s.summary }}</p>
+                </div>
             {% endfor %}
         </div>
     </div>

@@ -28,6 +28,9 @@
   "email": {{ s.email | prepend: 'mailto:' | jsonify }},
   "telephone": {{ s.phone_link | jsonify }},
   "address": { "@type": "PostalAddress", "addressLocality": {{ city | jsonify }}, "addressCountry": "PT" },
+  {%- if s.instagram %}
+  "sameAs": [{{ s.instagram | jsonify }}],
+  {%- endif %}
   "knowsAbout": ["Cabeleireiro", "Penteados de época", "Penteados de noiva", "Perucas", "Cinema", "Televisão", "Teatro"]
 }
 </script>
