@@ -7,8 +7,12 @@ layout: default
 {%- endcomment -%}
 <section class="hero">
     <div class="hero__text">
-        {%- comment -%} The name opens the h1 (shown as the gold kicker line) so the heading says who this is. {%- endcomment %}
-        <h1 class="hero__title"><span class="kicker hero__kicker">{{ site.data.settings.name }}{% if page.kicker %} · {{ page.kicker }}{% endif %}</span>{{ page.headline }}{% if page.headline_accent %} <em>{{ page.headline_accent }}</em>{% endif %}</h1>
+        {%- comment -%}
+            The h1 is the gold kicker line: the name plus the kicker, kept short (under 70 characters).
+            The big headline below it is styled text, not a heading.
+        {%- endcomment %}
+        <h1 class="kicker hero__kicker">{{ site.data.settings.name }}{% if page.kicker %} · {{ page.kicker }}{% endif %}</h1>
+        <p class="hero__title">{{ page.headline }}{% if page.headline_accent %} <em>{{ page.headline_accent }}</em>{% endif %}</p>
         {% if page.intro %}<p class="hero__lead">{{ page.intro }}</p>{% endif %}
         <div class="actions">
             <a class="btn btn--primary" href="{{ '/portfolio/' | relative_url }}">Ver portfólio{% include icon.html name="arrow-right" %}</a>

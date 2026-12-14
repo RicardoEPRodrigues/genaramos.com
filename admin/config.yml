@@ -21,7 +21,7 @@ collections:
         file: 'index.md'
         fields:
           - { label: 'Title', name: 'title', widget: 'hidden', default: 'Gena Ramos' }
-          - { label: 'Descrição (motores de busca)', name: 'description', widget: 'string', required: false, hint: 'Resumo da página para o Google e para as partilhas, com cerca de 150 caracteres.' }
+          - { label: 'Descrição (motores de busca)', name: 'description', widget: 'string', required: false, hint: 'Resumo da página para o Google e para as partilhas, entre 100 e 130 caracteres.' }
           - { label: 'Layout', name: 'layout', widget: 'hidden', default: 'home' }
           - { label: 'Destaque (pequenas maiúsculas)', name: 'kicker', widget: 'string', hint: 'Aparece por cima do título principal.' }
           - { label: 'Título principal', name: 'headline', widget: 'string', hint: 'Ex.: Cabelos que contam' }
@@ -62,7 +62,7 @@ collections:
         file: 'sobre.md'
         fields:
           - { label: 'Title', name: 'title', widget: 'hidden', default: 'Sobre' }
-          - { label: 'Descrição (motores de busca)', name: 'description', widget: 'string', required: false, hint: 'Resumo da página para o Google e para as partilhas, com cerca de 150 caracteres.' }
+          - { label: 'Descrição (motores de busca)', name: 'description', widget: 'string', required: false, hint: 'Resumo da página para o Google e para as partilhas, entre 100 e 130 caracteres.' }
           - { label: 'Layout', name: 'layout', widget: 'hidden', default: 'about' }
           - { label: 'Permalink', name: 'permalink', widget: 'hidden', default: '/sobre/' }
           - { label: 'Destaque', name: 'kicker', widget: 'string', required: false }
@@ -123,7 +123,7 @@ collections:
         file: 'servicos.md'
         fields:
           - { label: 'Title', name: 'title', widget: 'hidden', default: 'Serviços' }
-          - { label: 'Descrição (motores de busca)', name: 'description', widget: 'string', required: false, hint: 'Resumo da página para o Google e para as partilhas, com cerca de 150 caracteres.' }
+          - { label: 'Descrição (motores de busca)', name: 'description', widget: 'string', required: false, hint: 'Resumo da página para o Google e para as partilhas, entre 100 e 130 caracteres.' }
           - { label: 'Layout', name: 'layout', widget: 'hidden', default: 'services' }
           - { label: 'Permalink', name: 'permalink', widget: 'hidden', default: '/servicos/' }
           - { label: 'Destaque', name: 'kicker', widget: 'string', required: false }
@@ -199,7 +199,7 @@ collections:
         file: 'portfolio.md'
         fields:
           - { label: 'Title', name: 'title', widget: 'hidden', default: 'Portfólio' }
-          - { label: 'Descrição (motores de busca)', name: 'description', widget: 'string', required: false, hint: 'Resumo da página para o Google e para as partilhas, com cerca de 150 caracteres.' }
+          - { label: 'Descrição (motores de busca)', name: 'description', widget: 'string', required: false, hint: 'Resumo da página para o Google e para as partilhas, entre 100 e 130 caracteres.' }
           - { label: 'Layout', name: 'layout', widget: 'hidden', default: 'portfolio' }
           - { label: 'Permalink', name: 'permalink', widget: 'hidden', default: '/portfolio/' }
           - { label: 'Destaque', name: 'kicker', widget: 'string', required: false }
@@ -220,7 +220,7 @@ collections:
         file: 'contactos.md'
         fields:
           - { label: 'Title', name: 'title', widget: 'hidden', default: 'Contactos' }
-          - { label: 'Descrição (motores de busca)', name: 'description', widget: 'string', required: false, hint: 'Resumo da página para o Google e para as partilhas, com cerca de 150 caracteres.' }
+          - { label: 'Descrição (motores de busca)', name: 'description', widget: 'string', required: false, hint: 'Resumo da página para o Google e para as partilhas, entre 100 e 130 caracteres.' }
           - { label: 'Layout', name: 'layout', widget: 'hidden', default: 'contact' }
           - { label: 'Permalink', name: 'permalink', widget: 'hidden', default: '/contactos/' }
           - { label: 'Destaque', name: 'kicker', widget: 'string', required: false }
