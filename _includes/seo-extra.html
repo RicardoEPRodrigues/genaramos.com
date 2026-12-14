@@ -1,0 +1,58 @@
+{%- comment -%}
+  SEO additions that jekyll-seo-tag doesn't cover. Contact details come from
+  _data/settings.yml and page front matter, never hard-coded here.
+{%- endcomment -%}
+{%- assign s = site.data.settings -%}
+{%- if page.noindex %}
+<meta name="robots" content="noindex">
+{%- endif %}
+{%- if page.image and page.image_alt %}
+<meta property="og:image:alt" content="{{ page.image_alt | escape }}">
+{%- endif %}
+{%- assign person_id = '/#gena-ramos' | absolute_url -%}
+{%- assign city = s.location | split: ',' | first | strip -%}
+{%- if page.url == '/' %}
+{%- assign about = site.pages | where: "path", "sobre.md" | first %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": {{ person_id | jsonify }},
+  "name": {{ s.name | jsonify }},
+  "jobTitle": {{ s.tagline | jsonify }},
+  "description": {{ site.description | jsonify }},
+  "url": {{ '/' | absolute_url | jsonify }},
+  {%- if about.image %}
+  "image": {{ about.image | absolute_url | jsonify }},
+  {%- endif %}
+  "email": {{ s.email | prepend: 'mailto:' | jsonify }},
+  "telephone": {{ s.phone_link | jsonify }},
+  "address": { "@type": "PostalAddress", "addressLocality": {{ city | jsonify }}, "addressCountry": "PT" },
+  "knowsAbout": ["Cabeleireiro", "Penteados de época", "Penteados de noiva", "Perucas", "Cinema", "Televisão", "Teatro"]
+}
+</script>
+{%- elsif page.layout == 'support' %}
+{%- assign partner = page.partner %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": {{ page.title | jsonify }},
+  "description": {{ page.description | default: site.description | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "serviceType": "Apoio capilar, cabeleiras e próteses capilares",
+  "provider": [
+    { "@type": "Person", "@id": {{ person_id | jsonify }}, "name": {{ s.name | jsonify }} }
+    {%- if partner %},
+    {
+      "@type": "Organization",
+      "name": {{ partner.name | jsonify }},
+      "telephone": {{ partner.phone_link | jsonify }},
+      "address": { "@type": "PostalAddress", "streetAddress": {{ partner.address | jsonify }}, "addressLocality": "Torres Vedras", "addressCountry": "PT" }
+    }
+    {%- endif %}
+  ],
+  "areaServed": "Portugal"
+}
+</script>
+{%- endif %}

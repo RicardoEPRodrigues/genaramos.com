@@ -1,6 +1,7 @@
 ---
 layout: home
-title: Início
+title: Gena Ramos
+description: Gena Ramos, cabeleireira profissional com mais de 30 anos em cinema, televisão e teatro. Penteados de época, casamentos e clientes particulares.
 kicker: Cabeleireira Profissional — Cinema · TV · Teatro
 headline: Cabelos que contam
 headline_accent: histórias.

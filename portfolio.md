@@ -1,6 +1,7 @@
 ---
 layout: portfolio
 title: Portfólio
+description: "Créditos de Gena Ramos em cinema, televisão e teatro, de Variações e A Travessia ao Musical Amália: mais de trinta anos em cena."
 permalink: /portfolio/
 kicker: Portfólio
 headline: Mais de trinta anos em cena.

@@ -1,6 +1,7 @@
 ---
 layout: contact
 title: Contactos
+description: Fale com Gena Ramos para marcações, casamentos ou produções de cinema, televisão e teatro. Telefone, email e localização.
 permalink: /contactos/
 kicker: Contactos
 headline: Vamos

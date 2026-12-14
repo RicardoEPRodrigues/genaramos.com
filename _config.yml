@@ -2,10 +2,14 @@
 # (edited in the CMS as "Definições"), not here.
 title: Gena Ramos
 description: Cabeleireira profissional com mais de 30 anos de experiência em cinema, teatro e televisão.
+# Shown after the name in the home page <title>: "Gena Ramos | <tagline>".
+tagline: Cabeleireira para cinema, televisão, teatro e casamentos
 lang: pt-PT
 locale: pt_PT
 
-url: https://www.genaramos.com
+# No "www": GitHub Pages serves genaramos.com (CNAME) and redirects www to it,
+# so canonicals, og:url and the sitemap must use the bare domain.
+url: https://genaramos.com
 baseurl: ""
 
 permalink: /:title/
@@ -16,6 +20,25 @@ logo-light-theme: /assets/images/logo-gold-black.png
 monogram: /assets/images/monogram-gold-white.png
 monogram-light-theme: /assets/images/monogram-gold-black.png
 image: /assets/images/og-image.jpg
+
+# jekyll-seo-tag: large preview cards when links are shared.
+twitter:
+  card: summary_large_image
+
+defaults:
+  # Pages without their own photo use the share image (1200x630) for previews.
+  # Their layouts don't render page.image, so this only affects the <head>.
+  - scope: { path: "index.md" }
+    values: { image: /assets/images/og-image.jpg }
+  - scope: { path: "servicos.md" }
+    values: { image: /assets/images/og-image.jpg }
+  - scope: { path: "portfolio.md" }
+    values: { image: /assets/images/og-image.jpg }
+  # Keep the CMS and the error page out of the sitemap and search results.
+  - scope: { path: "admin" }
+    values: { sitemap: false }
+  - scope: { path: "404.html" }
+    values: { sitemap: false, noindex: true }
 
 plugins:
   - jekyll-seo-tag

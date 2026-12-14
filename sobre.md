@@ -1,6 +1,7 @@
 ---
 layout: about
 title: Sobre
+description: "Conheça Gena Ramos: mais de 30 anos a pentear para cinema, teatro, televisão e eventos, com penteados contemporâneos e de época."
 permalink: /sobre/
 kicker: Sobre mim
 headline: Gena Ramos

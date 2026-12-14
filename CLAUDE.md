@@ -14,6 +14,7 @@ Website for Gena Ramos, a professional hairdresser (cinema, TV, theatre, private
 - Built by **GitHub Pages**, so only whitelisted plugins work and Jekyll is pinned to 3.9 by the `github-pages` gem. Don't add plugins or Jekyll 4 features.
 - `Gemfile.lock` is committed so Netlify installs the same gems as local builds; `_site/` is gitignored. Keep Ruby at 2.7.6 (`.ruby-version`) and `ffi` below 1.17 (1.17+ needs Ruby 3). `netlify.toml` sets the build command and publish folder.
 - `_config.yml` changes need a server restart.
+- SEO: `jekyll-seo-tag` and `jekyll-sitemap`. `url` is `https://genaramos.com` without "www" (GitHub Pages redirects www to the bare domain), so canonicals and the sitemap don't point at redirects. Each page has a `description` (CMS field "Descrição (motores de busca)", about 150 characters). `_includes/seo-extra.html` adds `noindex` (front matter `noindex: true`), `og:image:alt` and the JSON-LD (`Person` on the home page, `Service` on Apoio Capilar). Pages without their own photo get `og-image.jpg` through `defaults` in `_config.yml`. `robots.txt` blocks `/admin/` and links the sitemap.
 - GitHub Pages compiles Sass with Ruby Sass, so avoid CSS `min()`/`max()`.
 
 ## Content

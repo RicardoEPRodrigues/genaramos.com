@@ -1,6 +1,7 @@
 ---
 layout: services
 title: Serviços
+description: Corte, coloração e penteados, penteados de noiva e trabalho cénico para cinema, TV e teatro, incluindo criação e manutenção de perucas.
 permalink: /servicos/
 kicker: Serviços
 headline: Do salão ao set, o mesmo cuidado em cada fio.
